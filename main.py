@@ -54,7 +54,7 @@ class Stock(BaseModel):
 
 @app.get("/")
 def home():
-    return FileResponse(BASE / "static" / "index.html")
+    return FileResponse(BASE / "index.html")
 
 @app.get("/api/dashboard")
 def dashboard():
